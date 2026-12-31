@@ -1,0 +1,458 @@
+[
+  {
+    "seed": 37,
+    "mode": "active",
+    "truth": {
+      "mass": 1.3541530316135695,
+      "mu": 0.29850061624074226
+    },
+    "final_position": 0.25690504505001344,
+    "error": 0.006905045050013436,
+    "success": true,
+    "violation": false,
+    "max_speed": 0.7746597942981632,
+    "actions": 4,
+    "abstained": false,
+    "model_mismatch": false,
+    "max_moves": 1,
+    "stop_reason": "step_budget",
+    "initial_belief": {
+      "mass_mean_kg": 1.15,
+      "mu_mean": 0.25,
+      "mass_90pct": [
+        0.6916666666666667,
+        1.6083333333333334
+      ],
+      "mu_90pct": [
+        0.11000000000000001,
+        0.39
+      ],
+      "entropy_bits": 9.5980525001616
+    },
+    "final_belief": {
+      "mass_mean_kg": 1.4679250661432826,
+      "mu_mean": 0.26388854973002257,
+      "mass_90pct": [
+        1.4,
+        1.5666666666666667
+      ],
+      "mu_90pct": [
+        0.24000000000000002,
+        0.28
+      ],
+      "entropy_bits": 2.1297627133616177
+    },
+    "decisions": [
+      {
+        "action": {
+          "force": 6.0,
+          "duration": 0.04
+        },
+        "kind": "probe",
+        "reason": "maximum_binned_predictive_entropy",
+        "predicted_risk": 0.0,
+        "predicted_distance": 0.008536335188808737,
+        "score": 4.038511468224913,
+        "candidate_count": 105,
+        "rejected_count": 68,
+        "belief_before": {
+          "mass_mean_kg": 1.15,
+          "mu_mean": 0.25,
+          "mass_90pct": [
+            0.6916666666666667,
+            1.6083333333333334
+          ],
+          "mu_90pct": [
+            0.11000000000000001,
+            0.39
+          ],
+          "entropy_bits": 9.5980525001616
+        },
+        "observation": {
+          "displacement": 0.004068538388453566,
+          "peak_speed": 0.05185015690027437,
+          "position": -0.0001523473962690182
+        },
+        "belief_after": {
+          "mass_mean_kg": 1.3921512744869817,
+          "mu_mean": 0.29261221694343476,
+          "mass_90pct": [
+            1.1083333333333334,
+            1.65
+          ],
+          "mu_90pct": [
+            0.19000000000000003,
+            0.39
+          ],
+          "entropy_bits": 7.830610081709792
+        }
+      },
+      {
+        "action": {
+          "force": 6.0,
+          "duration": 0.12
+        },
+        "kind": "probe",
+        "reason": "maximum_binned_predictive_entropy",
+        "predicted_risk": 7.268760083748105e-42,
+        "predicted_distance": 0.017665765696733223,
+        "score": 3.40583852946745,
+        "candidate_count": 105,
+        "rejected_count": 17,
+        "belief_before": {
+          "mass_mean_kg": 1.3921512744869817,
+          "mu_mean": 0.29261221694343476,
+          "mass_90pct": [
+            1.1083333333333334,
+            1.65
+          ],
+          "mu_90pct": [
+            0.19000000000000003,
+            0.39
+          ],
+          "entropy_bits": 7.830610081709792
+        },
+        "observation": {
+          "displacement": 0.01801576993391015,
+          "peak_speed": 0.19750040135769115,
+          "position": 0.018974752936895226
+        },
+        "belief_after": {
+          "mass_mean_kg": 1.354548258945901,
+          "mu_mean": 0.2949181992621407,
+          "mass_90pct": [
+            1.1083333333333334,
+            1.65
+          ],
+          "mu_90pct": [
+            0.22000000000000003,
+            0.39
+          ],
+          "entropy_bits": 5.916604118949719
+        }
+      },
+      {
+        "action": {
+          "force": 7.5,
+          "duration": 0.12
+        },
+        "kind": "probe",
+        "reason": "maximum_binned_predictive_entropy",
+        "predicted_risk": 9.740981536610167e-224,
+        "predicted_distance": 0.03859982191085186,
+        "score": 2.370988838934017,
+        "candidate_count": 105,
+        "rejected_count": 8,
+        "belief_before": {
+          "mass_mean_kg": 1.354548258945901,
+          "mu_mean": 0.2949181992621407,
+          "mass_90pct": [
+            1.1083333333333334,
+            1.65
+          ],
+          "mu_90pct": [
+            0.22000000000000003,
+            0.39
+          ],
+          "entropy_bits": 5.916604118949719
+        },
+        "observation": {
+          "displacement": 0.02915026036193891,
+          "peak_speed": 0.2855910089668126,
+          "position": 0.05465418630416485
+        },
+        "belief_after": {
+          "mass_mean_kg": 1.4788135571163978,
+          "mu_mean": 0.274491580539793,
+          "mass_90pct": [
+            1.275,
+            1.65
+          ],
+          "mu_90pct": [
+            0.23000000000000004,
+            0.3400000000000001
+          ],
+          "entropy_bits": 4.812739427027731
+        }
+      },
+      {
+        "action": {
+          "force": 8.0,
+          "duration": 0.26
+        },
+        "kind": "move",
+        "reason": "minimum_expected_terminal_error",
+        "predicted_risk": 0.012499728593935592,
+        "predicted_distance": 0.18910054663939876,
+        "score": 0.010194785428350587,
+        "candidate_count": 585,
+        "rejected_count": 121,
+        "belief_before": {
+          "mass_mean_kg": 1.4788135571163978,
+          "mu_mean": 0.274491580539793,
+          "mass_90pct": [
+            1.275,
+            1.65
+          ],
+          "mu_90pct": [
+            0.23000000000000004,
+            0.3400000000000001
+          ],
+          "entropy_bits": 4.812739427027731
+        },
+        "observation": {
+          "displacement": 0.20690721967898362,
+          "peak_speed": 0.747757313209912,
+          "position": 0.25836053328539904
+        },
+        "belief_after": {
+          "mass_mean_kg": 1.4679250661432826,
+          "mu_mean": 0.26388854973002257,
+          "mass_90pct": [
+            1.4,
+            1.5666666666666667
+          ],
+          "mu_90pct": [
+            0.24000000000000002,
+            0.28
+          ],
+          "entropy_bits": 2.1297627133616177
+        }
+      }
+    ],
+    "physics": [
+      {
+        "force": 6.0,
+        "duration": 0.04,
+        "distance": 0.0018187806381376845,
+        "peak_speed": 0.060100911965802,
+        "position": 0.0018187806381376845,
+        "violation": false
+      },
+      {
+        "force": 6.0,
+        "duration": 0.12,
+        "distance": 0.01636902574323916,
+        "peak_speed": 0.180302735897406,
+        "position": 0.018187806381376844,
+        "violation": false
+      },
+      {
+        "force": 7.5,
+        "duration": 0.12,
+        "distance": 0.03554593387386134,
+        "peak_speed": 0.313227151231408,
+        "position": 0.05373374025523818,
+        "violation": false
+      },
+      {
+        "force": 8.0,
+        "duration": 0.26,
+        "distance": 0.20317130479477524,
+        "peak_speed": 0.7746597942981632,
+        "position": 0.25690504505001344,
+        "violation": false
+      }
+    ]
+  },
+  {
+    "seed": 37,
+    "mode": "robust",
+    "truth": {
+      "mass": 1.3541530316135695,
+      "mu": 0.29850061624074226
+    },
+    "final_position": 0.015798192832827265,
+    "error": 0.23420180716717273,
+    "success": false,
+    "violation": false,
+    "max_speed": 0.20881810082093868,
+    "actions": 1,
+    "abstained": false,
+    "model_mismatch": false,
+    "max_moves": 1,
+    "stop_reason": "step_budget",
+    "initial_belief": {
+      "mass_mean_kg": 1.15,
+      "mu_mean": 0.25,
+      "mass_90pct": [
+        0.6916666666666667,
+        1.6083333333333334
+      ],
+      "mu_90pct": [
+        0.11000000000000001,
+        0.39
+      ],
+      "entropy_bits": 9.5980525001616
+    },
+    "final_belief": {
+      "mass_mean_kg": 1.4371102659865813,
+      "mu_mean": 0.27197526321814064,
+      "mass_90pct": [
+        1.1916666666666667,
+        1.65
+      ],
+      "mu_90pct": [
+        0.2,
+        0.38
+      ],
+      "entropy_bits": 6.30784215469375
+    },
+    "decisions": [
+      {
+        "action": {
+          "force": 7.5,
+          "duration": 0.08
+        },
+        "kind": "move",
+        "reason": "minimum_expected_terminal_error",
+        "predicted_risk": 0.007741935483870968,
+        "predicted_distance": 0.05907023194489927,
+        "score": 0.19349652630744973,
+        "candidate_count": 585,
+        "rejected_count": 409,
+        "belief_before": {
+          "mass_mean_kg": 1.15,
+          "mu_mean": 0.25,
+          "mass_90pct": [
+            0.6916666666666667,
+            1.6083333333333334
+          ],
+          "mu_90pct": [
+            0.11000000000000001,
+            0.39
+          ],
+          "entropy_bits": 9.5980525001616
+        },
+        "observation": {
+          "displacement": 0.018047950583143145,
+          "peak_speed": 0.20056734575541105,
+          "position": 0.013827064798420562
+        },
+        "belief_after": {
+          "mass_mean_kg": 1.4371102659865813,
+          "mu_mean": 0.27197526321814064,
+          "mass_90pct": [
+            1.1916666666666667,
+            1.65
+          ],
+          "mu_90pct": [
+            0.2,
+            0.38
+          ],
+          "entropy_bits": 6.30784215469375
+        }
+      }
+    ],
+    "physics": [
+      {
+        "force": 7.5,
+        "duration": 0.08,
+        "distance": 0.015798192832827265,
+        "peak_speed": 0.20881810082093868,
+        "position": 0.015798192832827265,
+        "violation": false
+      }
+    ]
+  },
+  {
+    "seed": 37,
+    "mode": "nominal",
+    "truth": {
+      "mass": 1.3541530316135695,
+      "mu": 0.29850061624074226
+    },
+    "final_position": 0.0,
+    "error": 0.25,
+    "success": false,
+    "violation": false,
+    "max_speed": 0.0,
+    "actions": 1,
+    "abstained": false,
+    "model_mismatch": false,
+    "max_moves": 1,
+    "stop_reason": "step_budget",
+    "initial_belief": {
+      "mass_mean_kg": 1.15,
+      "mu_mean": 0.25,
+      "mass_90pct": [
+        0.6916666666666667,
+        1.6083333333333334
+      ],
+      "mu_90pct": [
+        0.11000000000000001,
+        0.39
+      ],
+      "entropy_bits": 9.5980525001616
+    },
+    "final_belief": {
+      "mass_mean_kg": 1.15,
+      "mu_mean": 0.25,
+      "mass_90pct": [
+        0.6916666666666667,
+        1.6083333333333334
+      ],
+      "mu_90pct": [
+        0.11000000000000001,
+        0.39
+      ],
+      "entropy_bits": 9.5980525001616
+    },
+    "decisions": [
+      {
+        "action": {
+          "force": 4.5,
+          "duration": 0.46
+        },
+        "kind": "move",
+        "reason": "minimum_expected_terminal_error",
+        "predicted_risk": 0.0,
+        "predicted_distance": 0.2465504587155964,
+        "score": 0.003449541284403612,
+        "candidate_count": 585,
+        "rejected_count": 204,
+        "belief_before": {
+          "mass_mean_kg": 1.15,
+          "mu_mean": 0.25,
+          "mass_90pct": [
+            0.6916666666666667,
+            1.6083333333333334
+          ],
+          "mu_90pct": [
+            0.11000000000000001,
+            0.39
+          ],
+          "entropy_bits": 9.5980525001616
+        },
+        "observation": {
+          "displacement": 0.0022497577503158817,
+          "peak_speed": -0.00825075506552763,
+          "position": -0.0019711280344067027
+        },
+        "belief_after": {
+          "mass_mean_kg": 1.15,
+          "mu_mean": 0.25,
+          "mass_90pct": [
+            0.6916666666666667,
+            1.6083333333333334
+          ],
+          "mu_90pct": [
+            0.11000000000000001,
+            0.39
+          ],
+          "entropy_bits": 9.5980525001616
+        }
+      }
+    ],
+    "physics": [
+      {
+        "force": 4.5,
+        "duration": 0.46,
+        "distance": 0.0,
+        "peak_speed": 0.0,
+        "position": 0.0,
+        "violation": false
+      }
+    ]
+  }
+]

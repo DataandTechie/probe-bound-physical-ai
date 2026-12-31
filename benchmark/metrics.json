@@ -1,0 +1,42 @@
+{
+  "seed": 37,
+  "max_moves": 3,
+  "limits": {
+    "max_force": 8.0,
+    "max_duration": 0.8,
+    "max_speed": 0.8,
+    "workspace": 0.4,
+    "goal": 0.25,
+    "tolerance": 0.025,
+    "risk": 0.02
+  },
+  "modes": {
+    "active": {
+      "episodes": 36,
+      "safe_successes": 36,
+      "violations": 0,
+      "abstentions": 0,
+      "mean_abs_error_cm": 0.635,
+      "mean_actions": 4.028,
+      "mean_entropy_reduction_bits": 7.999
+    },
+    "robust": {
+      "episodes": 36,
+      "safe_successes": 36,
+      "violations": 0,
+      "abstentions": 0,
+      "mean_abs_error_cm": 0.628,
+      "mean_actions": 2.139,
+      "mean_entropy_reduction_bits": 8.172
+    },
+    "nominal": {
+      "episodes": 36,
+      "safe_successes": 2,
+      "violations": 22,
+      "abstentions": 24,
+      "mean_abs_error_cm": 50.978,
+      "mean_actions": 1.639,
+      "mean_entropy_reduction_bits": 0.0
+    }
+  }
+}
